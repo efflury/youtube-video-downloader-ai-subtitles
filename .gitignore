@@ -1,0 +1,49 @@
+# Local virtual environments, caches and test/build artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.spec
+*.egg-info/
+
+# User data, personal settings and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*token*.txt
+*cookies*.txt
+cookies.txt
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# Downloaded media, sidecars, temp files
+*.mp4
+*.mkv
+*.webm
+*.mov
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.srt
+*.vtt
+*.part
+*.ytdl
+*.tmp
+
+# Platform and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
