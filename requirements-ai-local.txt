@@ -1,0 +1,2 @@
+# Optional: free offline neural subtitles. Install only if needed.
+argostranslate>=1.9,<2

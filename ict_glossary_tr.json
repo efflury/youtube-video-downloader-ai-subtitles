@@ -1,0 +1,18 @@
+{
+  "bullish candle": "yükseliş mumu",
+  "bearish candle": "düşüş mumu",
+  "bullish": "yükseliş yönlü",
+  "bearish": "düşüş yönlü",
+  "fair value gap": "fair value gap (FVG)",
+  "market structure shift": "market structure shift (MSS)",
+  "order block": "order block",
+  "buy-side liquidity": "buy-side liquidity (BSL)",
+  "sell-side liquidity": "sell-side liquidity (SSL)",
+  "liquidity sweep": "likidite süpürmesi",
+  "displacement": "displacement",
+  "candle body": "mumun body kısmı",
+  "candlestick body": "mumun body kısmı",
+  "body of the candle": "mumun body kısmı",
+  "body of this candle": "bu mumun body kısmı",
+  "candle bodies": "mumların body kısımları"
+}

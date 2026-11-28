@@ -1,0 +1,2 @@
+# Optional: paid cloud API translation. Requires your own OPENAI_API_KEY.
+openai>=1.70,<3
